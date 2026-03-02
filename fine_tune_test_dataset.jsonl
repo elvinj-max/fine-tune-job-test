@@ -1,0 +1,10 @@
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: Apple releases a new iPhone model."}, {"role": "assistant", "content": "Technology"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: The stock market drops 3% today."}, {"role": "assistant", "content": "Finance"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: The local team wins the championship."}, {"role": "assistant", "content": "Sports"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: A new restaurant opens downtown."}, {"role": "assistant", "content": "Lifestyle"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: Scientists discover a new exoplanet."}, {"role": "assistant", "content": "Science"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: Government passes a new tax reform bill."}, {"role": "assistant", "content": "Politics"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: A major cyberattack affects millions of users."}, {"role": "assistant", "content": "Technology"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: Inflation rises for the third consecutive month."}, {"role": "assistant", "content": "Finance"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: The actor wins an international award."}, {"role": "assistant", "content": "Entertainment"}]}
+{"messages": [{"role": "system", "content": "You are a classification assistant."}, {"role": "user", "content": "Classify: Heavy rains cause flooding in several areas."}, {"role": "assistant", "content": "Weather"}]}
